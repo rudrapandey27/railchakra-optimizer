@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+.venv/
+venv/
+env/
+.env
+*.log
+
+# OR-Tools / model artifacts
+*.mps
+*.lp
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+*.local
+
+# Vite
+.vite/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+.dockerignore
+
+# Test artifacts
+test_backend.py
+*.coverage
+.pytest_cache/
+htmlcov/
+
+# Secrets
+.env.local
+.env.production
+secrets.yaml
